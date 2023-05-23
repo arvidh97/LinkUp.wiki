@@ -10,3 +10,17 @@
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+
+## `comments`
+
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| `id`           | bigint    | not null, primary key          |
+| `body`         | text      | not null                       |
+| `post_id`      | bigint    | not null, indexed, foreign key |
+| `commenter_id` | string    | not null, indexed, foreign key |
+| `created_at`   | datetime  | not null                       |
+| `updated_at`   | datetime  | not null, indexed, unique      |
+
+## `posts`
+

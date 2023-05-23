@@ -50,3 +50,13 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null, indexed, unique      |
 
+## `messages` 
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | bigint    | not null, primary key          |
+| `body`        | text      | not null                       |
+| `user1_id`    | bigint    | not null, indexed, foreign key |
+| `receiver_id` | bigint    | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null, indexed, unique      |

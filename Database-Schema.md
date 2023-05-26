@@ -67,7 +67,8 @@
 |--------------|-----------|--------------------------------|
 | `id`         | bigint    | not null, primary key          |
 | `user1_id`   | bigint    | not null, indexed, foreign key |
-| `user2_id`   | bigint    | not null, indexed, foreign key |
+| `user2_req`  | bigint    | not null, indexed, foreign key |
+| `accepted`   | boolean   | not null
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
